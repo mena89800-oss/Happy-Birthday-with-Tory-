@@ -1,0 +1,28 @@
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Website</title>
+  <style>
+    body{
+      background:black;
+      color:white;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+      font-family:Arial;
+    }
+
+    h1{
+      font-size:50px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Hello GitHub ✨</h1>
+
+</body>
+</html>
